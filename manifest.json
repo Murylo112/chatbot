@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Automatizador para Kick",
+  "version": "1.0",
+  "description": "Envia mensagens automáticas e ajusta o volume de lives na Kick.",
+  "permissions": [
+    "storage",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "*://kick.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://kick.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
