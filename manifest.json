@@ -9,7 +9,8 @@
     "tabs"
   ],
   "host_permissions": [
-    "*://kick.com/*"
+    "*://kick.com/*",
+    "*://*.googleapis.com/*"
   ],
   "action": {
     "default_popup": "popup.html",
